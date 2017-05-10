@@ -1,5 +1,5 @@
 Welcome to the share wiki!
-
+`
 <fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="false">
   <entity name="connection">
     <attribute name="record2roleid" />
@@ -15,3 +15,4 @@ Welcome to the share wiki!
     </link-entity>
   </entity>
 </fetch>
+`
